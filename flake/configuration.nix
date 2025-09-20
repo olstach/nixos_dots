@@ -236,6 +236,9 @@ services.pipewire = {
     nerd-fonts.hack
     nerd-fonts.jetbrains-mono
     nerd-fonts.space-mono
+    noto-fonts
+    noto-fonts-cjk-sans
+    noto-fonts-extra
     ];
 
   # Steam
@@ -268,6 +271,9 @@ services.pipewire = {
     unrar
     p7zip
     
+    udiskie
+    nicotine-plus
+
     home-manager
 
     kdePackages.dolphin
@@ -289,6 +295,10 @@ services.pipewire = {
     wlsunset
     networkmanagerapplet
     
+    pkgs.tibetan-machine
+
+    gamescope
+
    #wineWowPackages.staging
     (wineWowPackages.stable.override { waylandSupport = true; })
     pkgs.winetricks

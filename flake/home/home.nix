@@ -41,6 +41,8 @@
 
     obsidian
 
+    libreoffice
+
     krita
 
     thunderbird
